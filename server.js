@@ -32,14 +32,14 @@ app.listen(PORT, () => {
     console.log('Server running on PORT  ${actualPort}');
 });
 
-// SUPABASE SETUP
+// SUPABASE SETUP 
 
 
 // 1️⃣ Get Questions
 app.get('/api/getQuestions', async (req, res) =>  {
   try {
   const { data, error } = await supabase
-  .from("questions")
+  .from("quiz_questions")
   .select("*");
 
   if (error){ 
